@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SkillSpring | Youth Skills & Internships</title>
+  <title>Youth Skill Development and Internship Finder App</title>
 
   <style>
     :root {
@@ -41,14 +41,21 @@
       font: inherit;
     }
 
-    button,
-    a {
-      -webkit-tap-highlight-color: transparent;
-    }
-
     .container {
       width: min(1120px, calc(100% - 40px));
       margin: 0 auto;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
     }
 
     /* Navigation */
@@ -386,6 +393,10 @@
       background: white;
     }
 
+    .job-card[hidden] {
+      display: none;
+    }
+
     .job-top {
       display: flex;
       align-items: flex-start;
@@ -652,11 +663,17 @@
       <div class="container hero-grid">
         <div>
           <span class="eyebrow">Learn a skill. Find your next step.</span>
-          <h1>Your future starts with <span>one small step.</span></h1>
+
+          <h1>
+            Youth Skill Development
+            <span>and Internship Finder App</span>
+          </h1>
+
           <p class="hero-copy">
             Explore beginner-friendly learning paths and internship opportunities
             designed to help young people build skills and gain experience.
           </p>
+
           <div class="hero-actions">
             <a class="primary-button" href="#internships">Find an internship</a>
             <a class="text-link" href="#tracks">Explore skill tracks →</a>
@@ -673,24 +690,32 @@
             <div class="progress-label">
               <span>Web development</span><span>70%</span>
             </div>
-            <div class="progress-track"><div class="progress-fill" style="width:70%"></div></div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 70%"></div>
+            </div>
           </div>
 
           <div class="progress-item">
             <div class="progress-label">
               <span>Communication</span><span>45%</span>
             </div>
-            <div class="progress-track"><div class="progress-fill mint" style="width:45%"></div></div>
+            <div class="progress-track">
+              <div class="progress-fill mint" style="width: 45%"></div>
+            </div>
           </div>
 
           <div class="progress-item">
             <div class="progress-label">
               <span>Problem solving</span><span>60%</span>
             </div>
-            <div class="progress-track"><div class="progress-fill orange" style="width:60%"></div></div>
+            <div class="progress-track">
+              <div class="progress-fill orange" style="width: 60%"></div>
+            </div>
           </div>
 
-          <p class="hero-card-note">Small steps add up. Keep learning at your own pace.</p>
+          <p class="hero-card-note">
+            Small steps add up. Keep learning at your own pace.
+          </p>
         </aside>
       </div>
     </section>
@@ -714,7 +739,7 @@
 
           <article class="track-card">
             <div class="track-icon" aria-hidden="true">🎨</div>
-            <h3>Design & creativity</h3>
+            <h3>Design &amp; creativity</h3>
             <p>Practice visual design, storytelling, and creative thinking.</p>
           </article>
 
@@ -745,7 +770,11 @@
         <form class="search-panel" id="search-form">
           <label>
             <span class="visually-hidden">Search opportunities</span>
-            <input id="search-input" type="search" placeholder="Search role, skill, or company">
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search role, skill, or company"
+            >
           </label>
 
           <label>
@@ -765,8 +794,11 @@
         <p class="result-count" id="result-count" aria-live="polite"></p>
 
         <div class="job-grid" id="job-grid">
-          <article class="job-card" data-category="technology"
-            data-search="junior web assistant bright labs technology html css coding remote">
+          <article
+            class="job-card"
+            data-category="technology"
+            data-search="junior web assistant bright labs technology html css coding remote"
+          >
             <div class="job-top">
               <div class="company-mark" aria-hidden="true">🌱</div>
               <span class="tag">Beginner friendly</span>
@@ -776,15 +808,20 @@
             <div class="job-details">
               <span>📍 Remote</span><span>🕒 Part-time</span>
             </div>
-            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>Teamwork</span></div>
+            <div class="skill-tags">
+              <span>HTML</span><span>CSS</span><span>Teamwork</span>
+            </div>
             <div class="job-actions">
               <a class="apply-link" href="#how-it-works">View details →</a>
               <button class="save-button" type="button" aria-pressed="false">☆ Save</button>
             </div>
           </article>
 
-          <article class="job-card" data-category="design"
-            data-search="creative design intern pixel studio design graphics portfolio hybrid">
+          <article
+            class="job-card"
+            data-category="design"
+            data-search="creative design intern pixel studio design graphics portfolio hybrid"
+          >
             <div class="job-top">
               <div class="company-mark" aria-hidden="true">🎨</div>
               <span class="tag">Portfolio project</span>
@@ -794,15 +831,20 @@
             <div class="job-details">
               <span>📍 Hybrid</span><span>🕒 Flexible hours</span>
             </div>
-            <div class="skill-tags"><span>Design</span><span>Creativity</span><span>Visuals</span></div>
+            <div class="skill-tags">
+              <span>Design</span><span>Creativity</span><span>Visuals</span>
+            </div>
             <div class="job-actions">
               <a class="apply-link" href="#how-it-works">View details →</a>
               <button class="save-button" type="button" aria-pressed="false">☆ Save</button>
             </div>
           </article>
 
-          <article class="job-card" data-category="business"
-            data-search="research project assistant green future business research spreadsheets">
+          <article
+            class="job-card"
+            data-category="business"
+            data-search="research project assistant green future business research spreadsheets"
+          >
             <div class="job-top">
               <div class="company-mark" aria-hidden="true">🌍</div>
               <span class="tag">Learning opportunity</span>
@@ -812,15 +854,20 @@
             <div class="job-details">
               <span>📍 On-site</span><span>🕒 Part-time</span>
             </div>
-            <div class="skill-tags"><span>Research</span><span>Spreadsheets</span><span>Planning</span></div>
+            <div class="skill-tags">
+              <span>Research</span><span>Spreadsheets</span><span>Planning</span>
+            </div>
             <div class="job-actions">
               <a class="apply-link" href="#how-it-works">View details →</a>
               <button class="save-button" type="button" aria-pressed="false">☆ Save</button>
             </div>
           </article>
 
-          <article class="job-card" data-category="communication"
-            data-search="community content helper connect youth communication writing social media">
+          <article
+            class="job-card"
+            data-category="communication"
+            data-search="community content helper connect youth communication writing social media"
+          >
             <div class="job-top">
               <div class="company-mark" aria-hidden="true">💬</div>
               <span class="tag">Mentor support</span>
@@ -830,15 +877,20 @@
             <div class="job-details">
               <span>📍 Remote</span><span>🕒 Flexible hours</span>
             </div>
-            <div class="skill-tags"><span>Writing</span><span>Communication</span><span>Research</span></div>
+            <div class="skill-tags">
+              <span>Writing</span><span>Communication</span><span>Research</span>
+            </div>
             <div class="job-actions">
               <a class="apply-link" href="#how-it-works">View details →</a>
               <button class="save-button" type="button" aria-pressed="false">☆ Save</button>
             </div>
           </article>
 
-          <article class="job-card" data-category="technology"
-            data-search="data helper insight club technology data spreadsheets beginner">
+          <article
+            class="job-card"
+            data-category="technology"
+            data-search="data helper insight club technology data spreadsheets beginner"
+          >
             <div class="job-top">
               <div class="company-mark" aria-hidden="true">📈</div>
               <span class="tag">Beginner friendly</span>
@@ -848,15 +900,20 @@
             <div class="job-details">
               <span>📍 Remote</span><span>🕒 Short project</span>
             </div>
-            <div class="skill-tags"><span>Data</span><span>Spreadsheets</span><span>Accuracy</span></div>
+            <div class="skill-tags">
+              <span>Data</span><span>Spreadsheets</span><span>Accuracy</span>
+            </div>
             <div class="job-actions">
               <a class="apply-link" href="#how-it-works">View details →</a>
               <button class="save-button" type="button" aria-pressed="false">☆ Save</button>
             </div>
           </article>
 
-          <article class="job-card" data-category="business"
-            data-search="event planning assistant spark events business planning teamwork">
+          <article
+            class="job-card"
+            data-category="business"
+            data-search="event planning assistant spark events business planning teamwork"
+          >
             <div class="job-top">
               <div class="company-mark" aria-hidden="true">🎟️</div>
               <span class="tag">Team experience</span>
@@ -866,7 +923,9 @@
             <div class="job-details">
               <span>📍 On-site</span><span>🕒 Weekend project</span>
             </div>
-            <div class="skill-tags"><span>Planning</span><span>Teamwork</span><span>Organization</span></div>
+            <div class="skill-tags">
+              <span>Planning</span><span>Teamwork</span><span>Organization</span>
+            </div>
             <div class="job-actions">
               <a class="apply-link" href="#how-it-works">View details →</a>
               <button class="save-button" type="button" aria-pressed="false">☆ Save</button>
@@ -919,20 +978,6 @@
     </div>
   </footer>
 
-  <style>
-    .visually-hidden {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-  </style>
-
   <script>
     const searchForm = document.getElementById("search-form");
     const searchInput = document.getElementById("search-input");
@@ -949,15 +994,23 @@
       jobCards.forEach((card) => {
         const matchesText = card.dataset.search.includes(query);
         const matchesCategory =
-          selectedCategory === "all" || card.dataset.category === selectedCategory;
-        const shouldShow = matchesText && matchesCategory;
+          selectedCategory === "all" ||
+          card.dataset.category === selectedCategory;
 
+        const shouldShow = matchesText && matchesCategory;
         card.hidden = !shouldShow;
-        if (shouldShow) visibleCount++;
+
+        if (shouldShow) {
+          visibleCount++;
+        }
       });
 
       resultCount.textContent =
-        visibleCount + (visibleCount === 1 ? " opportunity found" : " opportunities found");
+        visibleCount +
+        (visibleCount === 1
+          ? " opportunity found"
+          : " opportunities found");
+
       emptyState.style.display = visibleCount === 0 ? "block" : "none";
     }
 
@@ -972,6 +1025,7 @@
     document.querySelectorAll(".save-button").forEach((button) => {
       button.addEventListener("click", () => {
         const isSaved = button.getAttribute("aria-pressed") === "true";
+
         button.setAttribute("aria-pressed", String(!isSaved));
         button.textContent = isSaved ? "☆ Save" : "★ Saved";
       });
